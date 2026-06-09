@@ -1,0 +1,14 @@
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\bin\Debug\net10.0\exercicio 01 Robinson.exe
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\bin\Debug\net10.0\exercicio 01 Robinson.deps.json
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\bin\Debug\net10.0\exercicio 01 Robinson.runtimeconfig.json
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\bin\Debug\net10.0\exercicio 01 Robinson.dll
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\bin\Debug\net10.0\exercicio 01 Robinson.pdb
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\exercicio 01 Robinson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\exercicio 01 Robinson.AssemblyInfoInputs.cache
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\exercicio 01 Robinson.AssemblyInfo.cs
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\exercicio 01 Robinson.csproj.CoreCompileInputs.cache
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\exercicio 01 Robinson.dll
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\refint\exercicio 01 Robinson.dll
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\exercicio 01 Robinson.pdb
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\exercicio 01 Robinson.genruntimeconfig.cache
+C:\Users\Matheus\source\repos\exercicio 01 Robinson\exercicio 01 Robinson\obj\Debug\net10.0\ref\exercicio 01 Robinson.dll
